@@ -10,7 +10,7 @@ Founder @ [sioralabs.com](https://sioralabs.com). I build devtools, break them, 
 
 [Siora](https://sioralabs.com) is an agentic research engine. One workspace, 100+ MCP integrations, 20+ models, voice in and out, a live sandbox, and web search that actually works. Pick your brain, run code, upload files, branch every reply.
 
-I was juggling ten tabs and four chatbots like an idiot. Built Siora so I could think instead of context-switch.
+I'm the kind of person who falls down rabbit holes and enjoys it. The problem is not finding information, it's that every AI chatbot makes stuff up and never tells you where it got the answer from. I wanted research that actually cites its sources and doesn't hallucinate. Siora compresses information across many sources and brings it all together in one place, with links you can check.
 
 ***
 
