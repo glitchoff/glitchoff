@@ -1,45 +1,43 @@
 # Abhay Kumar
 
-Building devtools @ [sioralabs.com](https://sioralabs.com)  
-TypeScript · React · Node · AI SDKs · Edge runtimes
+Founder @ [sioralabs.com](https://sioralabs.com). I build devtools, break them, then ship anyway.
 
 ---
 
-## What I Ship
+## Public stuff worth looking at
 
-| Project | What it does | Stack |
-|---------|--------------|-------|
-| [markify](https://github.com/glitchoff/markify) | Streaming Markdown renderer for React — no layout shift, progressive rendering as tokens arrive | TypeScript, React |
-| [scaff](https://github.com/glitchoff/scaff) | Zero-dependency CLI scaffolding tool. Any template, any stack | TypeScript, Node |
-| [mcp-chat](https://github.com/glitchoff/mcp-chat) | Chat UI built on the Model Context Protocol. Connects to MCP servers for filesystem, browser, API tools | Next.js, TypeScript, MCP SDK |
-| [opensh](https://github.com/glitchoff/opensh) | Bash-like shell with native file explorer + terminal, running entirely in the browser | HTML, JavaScript |
-| [playlikeyt](https://github.com/glitchoff/playlikeyt) | YouTube-like personal media player with custom controls and playlists | TypeScript, React |
-| [pdfFast](https://github.com/glitchoff/pdfFast) | Fast PDF generation and manipulation for Node.js | TypeScript |
-
----
-
-## Stack
-
-**Frontend:** React 19, Next.js 16, Tailwind CSS, Zustand  
-**Backend:** Node.js, Hono, Cloudflare Workers  
-**DevTools:** tsup, Vitest, Vite, pnpm, tsx  
-**AI/ML:** MCP SDK, OpenAI, Streamlit, Jupyter  
-**Other:** Puppeteer, FFmpeg, C++ (algorithms, ray tracing)
+| Repo | What it actually does |
+|------|----------------------|
+| [markify](https://github.com/glitchoff/markify) | Markdown renderer that streams live. No blank-screen waiting for AI chat UIs |
+| [scaff](https://github.com/glitchoff/scaff) | Zero-dep CLI for scaffolding. `npx scaff <template>` and go. No config files |
+| [mcp-chat](https://github.com/glitchoff/mcp-chat) | Chat UI on the Model Context Protocol. Connects to filesystem, browser, APIs |
+| [opensh](https://github.com/glitchoff/opensh) | Bash-like shell + file explorer running entirely in the browser. No backend |
+| [playlikeyt](https://github.com/glitchoff/playlikeyt) | Personal media player that works like YouTube but is yours |
+| [pdfFast](https://github.com/glitchoff/pdfFast) | Fast PDF generation for Node. Low memory, streaming output |
 
 ---
 
-## Currently Building
+## Stack I actually use
 
-- **Siora** — Research-focused AI agent with cross-thread retrieval and deep knowledge synthesis
-- Highlight AI — 50M-parameter SLM that compresses 10k-token contexts into ~12-token dense highlights
-
----
-
-## Find Me
-
-- Website: [sioralabs.com](https://sioralabs.com)
-- X/Twitter: [@glitchoff](https://x.com/glitchoff)
+React 19 · Next.js 16 · Tailwind v4 · TypeScript · Node · Hono · Cloudflare Workers · pnpm · Vite · AI/MCP SDKs · Python (ML, notebooks) · C++ (ray tracing, algos)
 
 ---
 
-*"I treat each project as a single knowledge unit — ship fast, iterate faster."*
+## What I'm building now
+
+- **Siora** — Research agent that remembers context across threads, not just one chat window
+- **Highlight AI** — 50M-param model that crushes 10k tokens into ~12 dense highlights
+
+---
+
+## Also
+
+- Anime: Steins;Gate, current season drops
+- Cricket / TNPL follower
+- Crypto-curious, not a maxi
+- Obsidian for notes, Neovim learner
+- Vegan-ish
+
+---
+
+[sioralabs.com](https://sioralabs.com) · [X](https://x.com/glitchoff)
