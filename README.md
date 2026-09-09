@@ -4,29 +4,23 @@ Founder @ [sioralabs.com](https://sioralabs.com). I build devtools, break them, 
 
 ---
 
-## Public stuff worth looking at
+## Siora
 
-| Repo | What it actually does |
-|------|----------------------|
-| [markify](https://github.com/glitchoff/markify) | Markdown renderer that streams live. No blank-screen waiting for AI chat UIs |
-| [scaff](https://github.com/glitchoff/scaff) | Zero-dep CLI for scaffolding. `npx scaff <template>` and go. No config files |
-| [mcp-chat](https://github.com/glitchoff/mcp-chat) | Chat UI on the Model Context Protocol. Connects to filesystem, browser, APIs |
-| [opensh](https://github.com/glitchoff/opensh) | Bash-like shell + file explorer running entirely in the browser. No backend |
-| [playlikeyt](https://github.com/glitchoff/playlikeyt) | Personal media player that works like YouTube but is yours |
-| [pdfFast](https://github.com/glitchoff/pdfFast) | Fast PDF generation for Node. Low memory, streaming output |
+[Siora](https://sioralabs.com) is an agentic research engine. One workspace, 100+ MCP integrations, 20+ models, voice, sandbox, live web search. Pick your brain, run code, upload files, branch every reply. Research without the tab switching.
+
+Built it because I was tired of jumping between 4 AI tools and losing context every time.
 
 ---
 
-## Stack I actually use
+## Other stuff I built
 
-React 19 · Next.js 16 · Tailwind v4 · TypeScript · Node · Hono · Cloudflare Workers · pnpm · Vite · AI/MCP SDKs · Python (ML, notebooks) · C++ (ray tracing, algos)
+**[markify](https://github.com/glitchoff/markify)** — Markdown renderer that streams live. No blank-screen waiting for AI chat UIs.
 
----
+**[scaff](https://github.com/glitchoff/scaff)** — Zero-dep CLI for scaffolding. `npx scaff <template>` and go. No config files.
 
-## What I'm building now
+**[mcp-chat](https://github.com/glitchoff/mcp-chat)** — Chat UI on the Model Context Protocol. Connects to filesystem, browser, APIs.
 
-- **Siora** — Research agent that remembers context across threads, not just one chat window
-- **Highlight AI** — 50M-param model that crushes 10k tokens into ~12 dense highlights
+**[playlikeyt](https://github.com/glitchoff/playlikeyt)** — Personal media player that works like YouTube but is yours.
 
 ---
 
