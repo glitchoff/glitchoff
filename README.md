@@ -16,7 +16,7 @@ I'm the kind of person who falls down rabbit holes and enjoys it. The problem is
 
 ## Other stuff
 
-**[markify](https://github.com/glitchoff/markify)** — Markdown renderer that streams live. No blank-screen waiting for AI chat UIs.
+**[markify](https://github.com/glitchoff/markify)** — Opinionated streaming Markdown renderer for React. Chess boards, PGN, math, Mermaid diagrams, 15+ callout types, tables with export, shadcn theming, next-themes, fully extensible. Powers Siora's message rendering.
 
 **[scaff](https://github.com/glitchoff/scaff)** — Zero-dep CLI for scaffolding. `npx scaff <template>` and go. No config files.
 
