@@ -1,8 +1,8 @@
 ﻿# Abhay Kumar
 
-CS undergrad at Indian Institute of Information Technology, Una (IIIT Una), from Rudrapur, India. I build developer tools and web products.
+CS undergrad at Indian Institute of Information Technology, Una (IIIT Una), from Rudrapur, India. I build developer tools, web products, and small systems software. Most of my work is in TypeScript and Python, and I also work with C++, Linux, and Cloudflare Workers.
 
-[Siora](https://github.com/glitchoff/siora) is the main thing I'm building right now: an AI chat workspace with persistent agents, bring-your-own-key models, MCP connectors, a sandbox, and scheduled agents (single Cloudflare Worker).
+[Siora](https://github.com/glitchoff/siora) is the main project I'm building right now: an AI chat workspace with persistent agents, bring-your-own-key models, MCP connectors, a sandbox, and scheduled agents, shipped as a single Cloudflare Worker.
 
 <p>
   <a href="https://github.com/glitchoff"><img src="https://img.shields.io/badge/GitHub-glitchoff-181717?style=flat-square&logo=github" alt="GitHub" /></a>
@@ -15,6 +15,7 @@ CS undergrad at Indian Institute of Information Technology, Una (IIIT Una), from
 - **[Kino](https://github.com/glitchoff/kino)** - TypeScript video engine. Write compositions in code, render MP4 with FFmpeg, preview in browser, export `.kino` artifacts.
 - **[markify](https://github.com/glitchoff/markify)** - Streaming Markdown renderer for React (code, math, Mermaid, tables, callouts, custom blocks).
 - **[scaff](https://github.com/glitchoff/scaff)** - CLI for jumping to registered projects from PowerShell, bash, or zsh.
+- **[MiniDock](https://github.com/glitchoff/mini-dock)** - Small container runtime in C++ using Linux namespaces, chroot, cgroups, and OverlayFS.
 - **[mcp-chat](https://github.com/glitchoff/mcp-chat)** - Chat UI for Model Context Protocol servers.
 
 ## Open source
@@ -27,7 +28,7 @@ CS undergrad at Indian Institute of Information Technology, Una (IIIT Una), from
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,cloudflare,docker,linux,git&theme=dark" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Cloudflare, Docker, Linux, Git" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,react,nextjs,nodejs,cloudflare,docker,linux,git&theme=dark" alt="TypeScript, JavaScript, Python, C++, React, Next.js, Node.js, Cloudflare, Docker, Linux, Git" />
 </p>
 
 ## Achievements
