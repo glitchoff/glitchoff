@@ -1,4 +1,4 @@
-﻿# Abhay Kumar
+﻿﻿# Abhay Kumar
 
 I'm Abhay, a B.Tech student in IT at Indian Institute of Information Technology, Una (IIIT Una), from Rudrapur, India. I build developer tools, web products, and small systems software. Most of my work is in TypeScript and Python, and I also work with C++, Linux, and Cloudflare Workers.
 
@@ -12,7 +12,7 @@ I built [Siora](https://github.com/glitchoff/siora), a production-level AI chat 
 ## Projects
 
 - **[Siora](https://github.com/glitchoff/siora)** - AI chat workspace. Agents, BYOK models, MCP connectors, skills, sandboxed execution, scheduled runs, and resumable streaming. Built with TypeScript and Cloudflare Workers.
-- **[Kino](https://github.com/glitchoff/kino)** - TypeScript video engine. Write compositions in code, render MP4 with FFmpeg, preview in browser, export `.kino` artifacts.
+- **[Kino](https://github.com/glitchoff/kino)** - TypeScript video engine. Write compositions in code, render frames with skia-canvas, encode with FFmpeg, preview in browser, export `.kino` artifacts.
 - **[markify](https://github.com/glitchoff/markify)** - Streaming Markdown renderer for React (code, math, Mermaid, tables, callouts, custom blocks).
 - **[scaff](https://github.com/glitchoff/scaff)** - CLI for jumping to registered projects from PowerShell, bash, or zsh.
 - **[MiniDock](https://github.com/glitchoff/mini-dock)** - Small container runtime in C++ using Linux namespaces, chroot, cgroups, and OverlayFS.
@@ -35,3 +35,4 @@ I built [Siora](https://github.com/glitchoff/siora), a production-level AI chat 
 - 1st place, Coders Faceoff (IIIT Una, 2025) - built a web app from a Figma design
 - 2nd place, Progathon 2025 (IIIT Una) - built MEDAI, an AI first-aid assistant
 - Round 2 qualifier, Udbhav Inter-IIIT Hackathon (Dec. 2025)
+
