@@ -1,6 +1,6 @@
 ﻿# Abhay Kumar
 
-CS undergrad building developer tools and web products.
+CS undergrad at Indian Institute of Information Technology, Una (IIIT Una), from Rudrapur, India. I build developer tools and web products.
 
 [Siora](https://github.com/glitchoff/siora) is the main thing I'm building right now: an AI chat workspace with persistent agents, bring-your-own-key models, MCP connectors, a sandbox, and scheduled agents (single Cloudflare Worker).
 
@@ -34,4 +34,3 @@ CS undergrad building developer tools and web products.
 ## Notes
 
 - Won 2 hackathons.
-- CS undergrad.
