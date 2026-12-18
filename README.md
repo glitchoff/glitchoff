@@ -1,24 +1,28 @@
-# Abhay Kumar
+﻿# Abhay Kumar
 
-CS undergrad, hobby dev, open-source contributor. I build devtools and small libraries, break them, then ship anyway.
+CS undergrad building developer tools and software products.
+
+Founder, [Siora Labs](https://sioralabs.com).
 
 ***
 
-## Stuff I build
+## What I'm building
 
-**[markify](https://github.com/glitchoff/markify)** — Opinionated streaming Markdown renderer for React. Chess boards, PGN, math, Mermaid diagrams, 15+ callout types, tables with export, shadcn theming, next-themes, fully extensible.
+**[Siora](https://github.com/glitchoff/siora)** - AI chat workspace with persistent agents, bring-your-own-key models, MCP connectors, a sandbox, and scheduled agents. Runs as a single Cloudflare Worker.
 
-**[scaff](https://github.com/glitchoff/scaff)** — Tiny CLI to register workspace roots (zones) and jump to any project by name from anywhere. `scaff my-app` just works, with shell integration on PowerShell, bash, and zsh.
+**[Kino](https://github.com/glitchoff/kino)** - TypeScript video engine. Write compositions in code, render to MP4 with FFmpeg, preview in the browser, and export a self-contained `.kino` artifact.
 
-**[mcp-chat](https://github.com/glitchoff/mcp-chat)** — Chat UI on the Model Context Protocol. Connects to filesystem, browser, APIs.
+**[markify](https://github.com/glitchoff/markify)** - Streaming Markdown renderer for React with support for code, math, Mermaid diagrams, tables, callouts, and custom blocks.
 
-More experiments live in my repositories — mostly TypeScript, Python, and whatever rabbit hole I'm down that week.
+**[scaff](https://github.com/glitchoff/scaff)** - CLI for registering workspace roots and jumping to projects by name from PowerShell, bash, or zsh.
+
+**[mcp-chat](https://github.com/glitchoff/mcp-chat)** - Chat UI for the Model Context Protocol.
 
 ***
 
 ## Open source
 
-Contributing to projects I use. Recent work includes a fix in TanStack Router for binary prerender responses being corrupted during build ([PR #8945](https://github.com/TanStack/router/pull/8945)).
+I contribute fixes and improvements to projects I use, including TanStack Router, freeCodeCamp, markitdown, and kana-dojo.
 
 ***
 
