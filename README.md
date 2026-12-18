@@ -30,7 +30,3 @@ CS undergrad at Indian Institute of Information Technology, Una (IIIT Una), from
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,cloudflare,docker,linux,git&theme=dark" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Cloudflare, Docker, Linux, Git" />
 </p>
-
-## Notes
-
-- Won 2 hackathons.
