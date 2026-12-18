@@ -30,3 +30,9 @@ CS undergrad at Indian Institute of Information Technology, Una (IIIT Una), from
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,cloudflare,docker,linux,git&theme=dark" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Cloudflare, Docker, Linux, Git" />
 </p>
+
+## Achievements
+
+- 1st place, Coders Faceoff (IIIT Una, 2025) - built a web app from a Figma design
+- 2nd place, Progathon 2025 (IIIT Una) - built MEDAI, an AI first-aid assistant
+- Round 2 qualifier, Udbhav Inter-IIIT Hackathon (Dec. 2025)
