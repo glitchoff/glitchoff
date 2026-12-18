@@ -6,7 +6,6 @@ CS undergrad at Indian Institute of Information Technology, Una (IIIT Una), from
 
 <p>
   <a href="https://github.com/glitchoff"><img src="https://img.shields.io/badge/GitHub-glitchoff-181717?style=flat-square&logo=github" alt="GitHub" /></a>
-  <a href="https://x.com/glitchoff"><img src="https://img.shields.io/badge/X-@glitchoff-000000?style=flat-square&logo=x" alt="X" /></a>
   <a href="https://sioralabs.com"><img src="https://img.shields.io/badge/Web-sioralabs.com-0a66c2?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
 </p>
 
