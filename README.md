@@ -2,7 +2,7 @@
 
 CS undergrad at Indian Institute of Information Technology, Una (IIIT Una), from Rudrapur, India. I build developer tools, web products, and small systems software. Most of my work is in TypeScript and Python, and I also work with C++, Linux, and Cloudflare Workers.
 
-I built [Siora](https://github.com/glitchoff/siora), a production-level AI chat workspace with persistent agents, bring-your-own-key models, MCP connectors, skills, a sandbox, and scheduled agents. It runs as a single Cloudflare Worker.
+I built [Siora](https://github.com/glitchoff/siora), a production-level AI chat workspace. It includes persistent agents, bring-your-own-key model support, MCP connectors, skills, sandboxed code execution, scheduled agents, and resumable streaming. It runs as a single Cloudflare Worker.
 
 <p>
   <a href="https://github.com/glitchoff"><img src="https://img.shields.io/badge/GitHub-glitchoff-181717?style=flat-square&logo=github" alt="GitHub" /></a>
@@ -11,12 +11,11 @@ I built [Siora](https://github.com/glitchoff/siora), a production-level AI chat 
 
 ## Projects
 
-- **[Siora](https://github.com/glitchoff/siora)** - AI chat workspace I built. Supports agents, BYOK models, MCP connectors, skills, sandboxed execution, and scheduled runs. Built with TypeScript and Cloudflare Workers.
+- **[Siora](https://github.com/glitchoff/siora)** - AI chat workspace. Agents, BYOK models, MCP connectors, skills, sandboxed execution, scheduled runs, and resumable streaming. Built with TypeScript and Cloudflare Workers.
 - **[Kino](https://github.com/glitchoff/kino)** - TypeScript video engine. Write compositions in code, render MP4 with FFmpeg, preview in browser, export `.kino` artifacts.
 - **[markify](https://github.com/glitchoff/markify)** - Streaming Markdown renderer for React (code, math, Mermaid, tables, callouts, custom blocks).
 - **[scaff](https://github.com/glitchoff/scaff)** - CLI for jumping to registered projects from PowerShell, bash, or zsh.
 - **[MiniDock](https://github.com/glitchoff/mini-dock)** - Small container runtime in C++ using Linux namespaces, chroot, cgroups, and OverlayFS.
-- **[mcp-chat](https://github.com/glitchoff/mcp-chat)** - Chat UI for Model Context Protocol servers.
 
 ## Open source
 
