@@ -1,6 +1,6 @@
 ﻿# Abhay Kumar
 
-CS undergrad at Indian Institute of Information Technology, Una (IIIT Una), from Rudrapur, India. I build developer tools, web products, and small systems software. Most of my work is in TypeScript and Python, and I also work with C++, Linux, and Cloudflare Workers.
+I'm Abhay, a B.Tech student in IT at Indian Institute of Information Technology, Una (IIIT Una), from Rudrapur, India. I build developer tools, web products, and small systems software. Most of my work is in TypeScript and Python, and I also work with C++, Linux, and Cloudflare Workers.
 
 I built [Siora](https://github.com/glitchoff/siora), a production-level AI chat workspace. It includes persistent agents, bring-your-own-key model support, MCP connectors, skills, sandboxed code execution, scheduled agents, and resumable streaming. It runs as a single Cloudflare Worker.
 
